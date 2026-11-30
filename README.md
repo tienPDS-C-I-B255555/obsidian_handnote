@@ -8,6 +8,7 @@ Demo
 Quick demo:
 
 https://github.com/user-attachments/assets/90caafc4-614a-4451-843d-f58fb666495c
+
 What you can do
 - Write anywhere: use an infinite canvas with pan and zoom.
 - Draw: use a pen, highlighter, stroke eraser, and adjustable colors and line widths.
