@@ -30,14 +30,15 @@ Want a separate handwriting note?
 Run New handwriting page from the Command palette.
 <img width="587" height="250" alt="image" src="https://github.com/user-attachments/assets/cdb15adb-bd11-4749-ab94-d52cd9357785" />
 Essential controls
-To…	Do this
-Select several objects	Choose Pointer, then left-drag a selection box from empty paper.
-Add or remove an object from the selection	Shift-click it with Pointer.
-Move selected objects	Drag one of the selected objects.
-Delete selected objects	Press Delete or Backspace while the canvas has focus.
-Move around the canvas	Hold the right mouse button and drag, with any tool.
-Zoom	Hold Ctrl/Cmd and scroll, or use the zoom buttons.
-Edit existing text	Double-click it.
+| To… | Do this |
+| --- | --- |
+| Select several objects | Choose **Pointer**, then left-drag a selection box from empty paper. |
+| Add or remove an object from the selection | **Shift-click** it with Pointer. |
+| Move selected objects | Drag one of the selected objects. |
+| Delete selected objects | Press **Delete** or **Backspace** while the canvas has focus. |
+| Move around the canvas | Hold the **right mouse button** and drag, with any tool. |
+| Zoom | Hold **Ctrl/Cmd** and scroll, or use the zoom buttons. |
+| Edit existing text | **Double-click** it. |
 
 
 Click empty paper with Pointer to clear the selection. The eraser removes whole ink or shape strokes; use Pointer and Delete for text and images.
