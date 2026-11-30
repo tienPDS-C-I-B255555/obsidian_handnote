@@ -1,9 +1,9 @@
 {
   "id": "handnote",
-  "name": "handnote",
-  "version": "1.0.0",
-  "minAppVersion": "1.8.7",
-  "description": "Handwriting boards inside notes, with standalone writing pages.",
+  "name": "Handnote",
+  "version": "0.9.4",
+  "minAppVersion": "1.15.1",
+  "description": "Handwrite, sketch diagrams, and add formatted text and images to an infinite canvas inside your notes.",
   "author": "Thuy Tien",
   "isDesktopOnly": true
 }
