@@ -5,6 +5,10 @@ Work through equations by hand, draw a diagram, or combine text and images besid
 Demo
 <img width="831" height="569" alt="image" src="https://github.com/user-attachments/assets/2dc90b38-a6f3-43ea-84f6-8150a5068739" />
 
+Quick demo:
+
+https://github.com/user-attachments/assets/90caafc4-614a-4451-843d-f58fb666495c
+
 
 - Infinite canvas: write in all directions, pan independently of selection, and zoom around your cursor.
 - Drawing tools: pen, highlighter, stroke eraser, ink colors, and adjustable stroke width.
@@ -14,14 +18,7 @@ Demo
 - Paper appearance: ruled lines, square grids, dots, or blank paper, with light, dark, and custom colors.
 - Images and imports: paste images or text, import local files, or copy content from another note.
 - Exports: PNG, JPEG, SVG, and editable Handnote JSON.
-Installation
-Manual installation
-1. Download main.js, manifest.json, and styles.css from the same release or distribution.
-2. Open your vault's .obsidian/plugins/ directory.
-3. Create a plugin folder named after the id in manifest.json and place the three files inside it.
-4. Restart Obsidian.
-5. Open Settings → Community plugins, allow community plugins if needed, and enable Handnote.
-To update, replace the plugin files with the new version and disable/re-enable the plugin.
+
 Quick start
 1. Open a Markdown note and place your cursor where you want to add a canvas.
 2. Run Insert handwriting board from the Command palette, or use the editor's right-click menu.
@@ -29,48 +26,14 @@ Quick start
 4. Choose a drawing tool, a shape, or Text and start working.
 Drawing changes save back to the note automatically. Use Save to request a save, Expand for a larger editor, and Fit to bring the drawing into view.
 
-#Quick start: 
 <img width="782" height="494" alt="image" src="https://github.com/user-attachments/assets/399d49b1-86c1-4cf7-b393-d3a41b4f59e7" />
 
 To create a separate handwriting note, run New handwriting page from the Command palette.
-Canvas controls
-Action	Control
-Draw, highlight, or create a shape	Choose a tool and drag with the left mouse button.
-Select an object	Choose Pointer and click the object.
-Select several objects	With Pointer, drag a selection rectangle from empty paper.
-Add or remove an object from the selection	Shift-click with Pointer.
-Move the selected group	Drag one of its selected objects.
-Clear the selection	Click empty paper with Pointer.
-Delete the selection	Press Delete or Backspace while the canvas has focus.
-Pan the canvas	Hold the right mouse button and drag, with any tool. Middle-button dragging also works.
-Scroll across the canvas	Use the mouse wheel or trackpad scroll.
-Zoom around the cursor	Hold Ctrl/Cmd and scroll, or use the zoom controls.
+<img width="587" height="250" alt="image" src="https://github.com/user-attachments/assets/cdb15adb-bd11-4749-ab94-d52cd9357785" />
 
 
-Left-button Pointer gestures select or move objects. Right-button dragging moves the view while preserving the selection.
 
-The eraser removes entire ink or shape strokes. Remove text and images by selecting them and pressing Delete.
-Text
-Choose Text and click empty paper to create a text box. Type or paste text, choose a font and formatting, then click outside to finish. There is no separate Save or Cancel button in the text editor.
-- Move: drag an existing text object with Pointer or Text. While editing, drag its border; dropping it finishes the edit and selects the text.
-- Resize: drag the text box's resize handle to change its wrapping width.
-- Edit again: double-click the text.
-- Delete: select the text object and press Delete. Inside the text editor, Delete edits characters normally.
-Font choices: Default, Arial, Calibri, Segoe UI, Verdana, Tahoma, Trebuchet MS, Georgia, Times New Roman, Consolas, Courier New, and Comic Sans MS.
 
-Fonts use your device's installed fonts, with fallback font stacks. Font family, size, bold, italic, and color apply to the whole text box.
-Keyboard shortcuts
-Canvas shortcuts require focus on the canvas. Text formatting shortcuts apply inside the text editor.
-Shortcut	Action
-Ctrl/Cmd+Z	Undo a canvas operation.
-Ctrl/Cmd+Shift+Z or Ctrl/Cmd+Y	Redo a canvas operation.
-Delete / Backspace	Delete selected objects outside text input.
-Ctrl/Cmd+Plus / Minus	Zoom in or out.
-Ctrl/Cmd+0	Fit the drawing into view.
-Ctrl/Cmd+B	Toggle bold while editing text.
-Ctrl/Cmd+I	Toggle italic while editing text.
-Ctrl/Cmd+Enter	Finish editing text.
-Esc	Cancel an active canvas drag or finish text editing.
 
 
 Paper and colors
