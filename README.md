@@ -8,66 +8,86 @@ Demo
 Quick demo:
 
 https://github.com/user-attachments/assets/90caafc4-614a-4451-843d-f58fb666495c
-
-
-- Infinite canvas: write in all directions, pan independently of selection, and zoom around your cursor.
-- Drawing tools: pen, highlighter, stroke eraser, ink colors, and adjustable stroke width.
-- Shapes: lines, arrows, rectangles, ellipses, circles, triangles, and diamonds.
-- Editable text: movable text boxes with 12 font choices, bold, italic, size, and color.
-- Multiple selection: select, move, or delete several objects together, with undo and redo.
-- Paper appearance: ruled lines, square grids, dots, or blank paper, with light, dark, and custom colors.
-- Images and imports: paste images or text, import local files, or copy content from another note.
-- Exports: PNG, JPEG, SVG, and editable Handnote JSON.
-
-Quick start
-1. Open a Markdown note and place your cursor where you want to add a canvas.
-2. Run Insert handwriting board from the Command palette, or use the editor's right-click menu.
-3. Switch to Live Preview or Reading view to interact with the canvas.
-4. Choose a drawing tool, a shape, or Text and start working.
-Drawing changes save back to the note automatically. Use Save to request a save, Expand for a larger editor, and Fit to bring the drawing into view.
+What you can do
+- Write anywhere: use an infinite canvas with pan and zoom.
+- Draw: use a pen, highlighter, stroke eraser, and adjustable colors and line widths.
+- Add shapes: draw lines, arrows, rectangles, circles, and more.
+- Add text: choose from 12 fonts, use bold or italic, and move text boxes freely.
+- Edit groups: select several objects, move or delete them together, and undo changes.
+- Change the paper: choose blank, lined, square, or dotted backgrounds with light, dark, or custom colors.
+- Import and share: add images or content from other notes, then export PNG, JPEG, SVG, or editable JSON.
+Get started
+1. Open a note and place your cursor where you want to draw.
+2. Open the Command palette and run Insert handwriting board. You can also right-click in the editor and choose the same command.
+3. Use Live Preview or Reading view to see the canvas.
+4. Pick a tool and start drawing.
 
 <img width="782" height="494" alt="image" src="https://github.com/user-attachments/assets/399d49b1-86c1-4cf7-b393-d3a41b4f59e7" />
 
-To create a separate handwriting note, run New handwriting page from the Command palette.
+Your drawing saves automatically. Use Expand for a larger editor and Fit to bring your drawing into view.
+Want a separate handwriting note?
+Run New handwriting page from the Command palette.
 <img width="587" height="250" alt="image" src="https://github.com/user-attachments/assets/cdb15adb-bd11-4749-ab94-d52cd9357785" />
+Essential controls
+To…	Do this
+Select several objects	Choose Pointer, then left-drag a selection box from empty paper.
+Add or remove an object from the selection	Shift-click it with Pointer.
+Move selected objects	Drag one of the selected objects.
+Delete selected objects	Press Delete or Backspace while the canvas has focus.
+Move around the canvas	Hold the right mouse button and drag, with any tool.
+Zoom	Hold Ctrl/Cmd and scroll, or use the zoom buttons.
+Edit existing text	Double-click it.
 
 
+Click empty paper with Pointer to clear the selection. The eraser removes whole ink or shape strokes; use Pointer and Delete for text and images.
 
+Canvas shortcuts: Undo with Ctrl/Cmd+Z. Redo with Ctrl/Cmd+Shift+Z or Ctrl/Cmd+Y.
+Add and format text
+Choose Text, click empty paper, and type or paste. Pick a font, size, color, B, or I, then click outside to save.
 
+Drag an existing text object to move it. While editing, you can drag its border to move it or its resize handle to change the wrapping width.
 
+Use Ctrl/Cmd+B for bold and Ctrl/Cmd+I for italic while editing. Formatting applies to the whole text box.
+Change the paper
+Click Paper to choose a background, grid spacing, and colors. Click Paper again or click outside to close the menu.
 
-Paper and colors
-Click Paper to open its options. The menu does not open on hover. Click Paper again, click outside, or press Esc while the menu has focus to close it.
-
-Choose the paper pattern and grid spacing, then select light, dark, or custom colors. Paper settings do not change Obsidian's global theme.
-
-Grid settings are saved with the drawing. Appearance preferences are remembered on the current device.
+You can customize the paper without changing Obsidian's global theme.
 Import and export
-Import → From computer accepts supported images, plain text, Markdown, and Handnote JSON. Import → From another note copies text, a Handnote drawing, or supported embedded images from another note in the same vault.
+- Import → From computer: add supported images, text, Markdown, or Handnote JSON.
+- Import → From another note: copy text, drawings, or supported embedded images from another note in your vault.
+- Paste: paste text or supported images into the focused canvas.
+Imports create copies and leave the source files unchanged.
 
-Imports create independent copies without changing the source note or file. You can also paste text and supported images directly into the focused canvas.
-Format	Use
-PNG	Share a raster image.
-JPEG	Share a raster image in JPEG format.
-SVG	Share a vector drawing with text. Font rendering can vary between devices.
-JSON	Keep an editable drawing that can be imported into Handnote.
+To export, choose a format and click Export:
+Format	Best for
+PNG / JPEG	Sharing your drawing as an image.
+SVG	Sharing a scalable vector drawing.
+JSON	Keeping an editable copy to import into Handnote.
 
 
-Choose a format and click Export. Image and SVG exports frame the drawing's content, including objects outside the original paper coordinates.
-Data and privacy
-- Drawing storage: drawings are embedded in Markdown notes as JSON inside a windie-ink fenced block.
-- Images: imported images are embedded in the drawing data, so image-heavy drawings increase note size.
-- Local operation: no account, API key, or external service is required.
-- Device-local state: preferences, camera position, in-progress text, and recovery drafts use local app storage and do not travel with the Markdown note.
-- History: undo/redo is kept in memory and may reset after a reload or external note change.
-If Handnote is disabled, the stored drawing data remains in the note, but interactive editing is unavailable. Export an image or SVG to share with people who do not use the plugin. Keep normal vault backups for long-term recovery.
-Compatibility and limits
-- Designed for desktop use with a mouse and keyboard. Touch-only drawing is not supported in this build.
-- Graphical editing is available in Live Preview and Reading view. Source mode shows the stored drawing block.
-- The canvas has no fixed paper edge. Zoom is currently limited to 1%–1600%.
-- Text formatting applies to an entire text box, rather than individual words.
-- Large drawings and embedded images can affect performance. Raster exports reduce resolution when necessary to stay within their size limits.
-Feedback and bug reports
-Open an issue in this repository with your Obsidian version, operating system, steps to reproduce, and expected versus actual behavior. A small example drawing or screenshot can help explain the problem.
+Exports include all drawing content, including objects outside the current view.
+<details>
+<summary>Storage, privacy, and limitations</summary>Where your work is saved
+Drawings are stored in the note as JSON inside a windie-ink fenced block. Imported images are embedded in that data and can increase the note's size.
+
+If you disable Handnote, the drawing data stays in the note. Export an image or SVG to share your work with people who do not use the plugin.
+Privacy and local settings
+No account, API key, or external service is required.
+
+Preferences, camera position, in-progress text, and recovery drafts are stored locally on the current device and do not travel with the Markdown note. Undo/redo history may reset after a reload or external note change. Keep regular vault backups for long-term recovery.
+Current limits
+- Desktop mouse and keyboard input only; touch-only drawing is not supported.
+- Use Live Preview or Reading view for graphical editing. Source mode shows the stored drawing data.
+- Zoom ranges from 1% to 1600%.
+- Formatting applies to a whole text box, rather than individual words.
+- Font availability depends on your device; unavailable fonts use fallbacks. SVG text may look different on another device.
+- Large drawings and embedded images can affect performance. Raster exports may reduce resolution to stay within size limits.
+</details><details>
+<summary>Manual installation</summary>1. Download main.js, manifest.json, and styles.css from the same release.
+2. Place them in your vault's .obsidian/plugins/handnote/ folder.
+3. Restart Obsidian and enable Handnote in Settings → Community plugins.
+To update, replace the plugin files and disable/re-enable Handnote.
+</details>Feedback
+Found a bug? Open an issue with your Obsidian version, operating system, steps to reproduce, and expected versus actual behavior. Add a screenshot or small example when useful.
 License
-See LICENSE for this project's license terms.
+See LICENSE for the license terms.
