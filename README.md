@@ -85,7 +85,8 @@ Current limits
 - Font availability depends on your device; unavailable fonts use fallbacks. SVG text may look different on another device.
 - Large drawings and embedded images can affect performance. Raster exports may reduce resolution to stay within size limits.
 </details><details>
-<summary>Manual installation</summary>1. Download main.js, manifest.json, and styles.css from the same release.
+<summary>Manual installation</summary>
+1. Download main.js, manifest.json, and styles.css from the same release.
 2. Place them in your vault's .obsidian/plugins/handnote/ folder.
 3. Restart Obsidian and enable Handnote in Settings → Community plugins.
 To update, replace the plugin files and disable/re-enable Handnote.
