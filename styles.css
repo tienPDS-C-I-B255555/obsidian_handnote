@@ -1,0 +1,261 @@
+/* Handnote 0.8.0: private palette. Does not change Obsidian's theme. */
+.windie-ink, .windie-ink-shape-menu, .windie-ink-paper-menu, .windie-ink-import-menu, .windie-ink-import-dialog {
+  --ink-paper: #fffef8;
+  --ink-grid: #dce5ed;
+  --ink-default: #172536;
+  --ink-ui-scheme: light;
+  --ink-ui-panel: #ffffff;
+  --ink-ui-toolbar: #f3f5f8;
+  --ink-ui-button: #ffffff;
+  --ink-ui-hover: #e7edf6;
+  --ink-ui-border: #cbd4e0;
+  --ink-ui-text: #1c293a;
+  --ink-ui-muted: #657389;
+  --ink-ui-accent: #2563eb;
+  --ink-ui-accent-text: #ffffff;
+  color-scheme: var(--ink-ui-scheme) !important;
+  color: var(--ink-ui-text) !important;
+  background: var(--ink-ui-panel) !important;
+  border-color: var(--ink-ui-border) !important;
+  box-sizing: border-box;
+}
+.windie-ink[data-ink-theme="dark"],
+.windie-ink-shape-menu[data-ink-theme="dark"],
+.windie-ink-paper-menu[data-ink-theme="dark"],
+.windie-ink-import-menu[data-ink-theme="dark"],
+.windie-ink-import-dialog[data-ink-theme="dark"] {
+  --ink-paper: #20242c;
+  --ink-grid: #343c49;
+  --ink-default: #edf2fa;
+  --ink-ui-scheme: dark;
+  --ink-ui-panel: #20242c;
+  --ink-ui-toolbar: #191e26;
+  --ink-ui-button: #2b3340;
+  --ink-ui-hover: #3b4759;
+  --ink-ui-border: #465267;
+  --ink-ui-text: #edf2fa;
+  --ink-ui-muted: #a7b4c8;
+  --ink-ui-accent: #7aa7ff;
+  --ink-ui-accent-text: #10203c;
+}
+.windie-ink { display: block; width: 100%; margin: 14px 0; overflow: hidden; border: 1px solid; border-radius: 12px; }
+.windie-ink:focus-visible { outline: 2px solid var(--ink-ui-accent); outline-offset: 2px; }
+.windie-ink .windie-ink-tools {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px;
+  color: var(--ink-ui-text) !important;
+  background: var(--ink-ui-toolbar) !important;
+  border-bottom: 1px solid var(--ink-ui-border) !important;
+}
+.windie-ink .windie-ink-tools button, .windie-ink .windie-ink-tools select,
+.windie-ink-shape-menu button {
+  color-scheme: var(--ink-ui-scheme) !important;
+  color: var(--ink-ui-text) !important;
+  background: var(--ink-ui-button) !important;
+  background-image: none !important;
+  border: 1px solid var(--ink-ui-border) !important;
+  box-shadow: none !important; text-shadow: none !important; filter: none !important;
+  transition: none !important;
+  font-family: inherit; font-size: 12px;
+}
+.windie-ink .windie-ink-tools button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  height: 30px; padding: 0 10px; border-radius: 5px; white-space: nowrap;
+}
+.windie-ink .windie-ink-tools button svg { flex-shrink: 0; color: inherit !important; stroke: currentColor !important; }
+.windie-ink .windie-ink-tools select { appearance: auto !important; height: 30px; max-width: 155px; padding: 0 6px; border-radius: 5px; }
+.windie-ink .windie-ink-tools select option { color: var(--ink-ui-text) !important; background: var(--ink-ui-panel) !important; }
+.windie-ink .windie-ink-tools button:not(:disabled):hover,
+.windie-ink .windie-ink-tools select:hover, .windie-ink-shape-menu button:hover { background: var(--ink-ui-hover) !important; }
+.windie-ink .windie-ink-tools button[aria-pressed="true"],
+.windie-ink-shape-menu button[aria-checked="true"] {
+  color: var(--ink-ui-accent-text) !important;
+  background: var(--ink-ui-accent) !important;
+  border-color: var(--ink-ui-accent) !important;
+}
+.windie-ink .windie-ink-tools button:disabled { opacity: .4; cursor: default; }
+.windie-ink .windie-ink-tools button:focus-visible,
+.windie-ink .windie-ink-tools select:focus-visible,
+.windie-ink-shape-menu button:focus-visible { outline: 2px solid var(--ink-ui-accent) !important; outline-offset: 2px; }
+.windie-ink .windie-ink-tools label { display: inline-flex; align-items: center; gap: 4px; margin: 0 4px; color: var(--ink-ui-text) !important; font-size: 12px; white-space: nowrap; }
+.windie-ink .windie-ink-tools input[type="color"] {
+  width: 32px; height: 28px; padding: 2px; cursor: pointer;
+  color-scheme: var(--ink-ui-scheme) !important;
+  background: var(--ink-ui-button) !important;
+  border: 1px solid var(--ink-ui-border) !important; border-radius: 5px;
+  box-shadow: none !important; filter: none !important;
+}
+.windie-ink .windie-ink-tools input[type="checkbox"] {
+  appearance: auto !important; margin: 0;
+  color-scheme: var(--ink-ui-scheme) !important;
+  accent-color: var(--ink-ui-accent); box-shadow: none !important; filter: none !important;
+}
+.windie-ink .windie-ink-tools input[type="checkbox"]::after { content: none !important; }
+.windie-ink .windie-ink-tools input[type="range"] { appearance: none !important; width: 75px; height: 18px; margin: 0 4px; background: transparent !important; box-shadow: none !important; filter: none !important; }
+.windie-ink .windie-ink-tools input[type="range"]::-webkit-slider-runnable-track { height: 4px; border: 0; border-radius: 4px; background: var(--ink-ui-border) !important; }
+.windie-ink .windie-ink-tools input[type="range"]::-webkit-slider-thumb { appearance: none; width: 14px; height: 14px; margin-top: -5px; border: 0; border-radius: 50%; background: var(--ink-ui-accent) !important; }
+.windie-ink .windie-ink-status { padding: 6px 10px; color: var(--ink-ui-muted) !important; background: var(--ink-ui-panel) !important; border-bottom: 1px solid var(--ink-ui-border) !important; font-size: 11px; line-height: 1.5; }
+.windie-ink canvas { display: block; width: 100%; height: auto; background: var(--ink-paper); cursor: default; }
+.windie-ink.is-editing canvas { cursor: crosshair; touch-action: none; user-select: none; -webkit-user-select: none; }
+.windie-ink.is-editing[data-tool="pen"] canvas { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 16L15 5L19 9L8 20L3 21Z' fill='%2379a9ff' stroke='%23111b2b' stroke-width='1.3'/%3E%3Cpath d='M15 5L17 3Q18 2 19 3L21 5Q22 6 21 7L19 9Z' fill='%23edf2fa' stroke='%23111b2b' stroke-width='1.3'/%3E%3C/svg%3E") 3 21, crosshair; }
+.windie-ink.is-editing[data-tool="eraser"] canvas { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='14' cy='14' r='11' fill='none' stroke='white' stroke-width='3'/%3E%3Ccircle cx='14' cy='14' r='11' fill='none' stroke='%23334155' stroke-width='1.3'/%3E%3C/svg%3E") 14 14, crosshair; }
+.windie-ink.is-editing[data-tool="highlight"] canvas { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect x='3' y='8' width='18' height='9' rx='2' fill='%23facc15' fill-opacity='.65' stroke='%23334155' stroke-width='1.4'/%3E%3C/svg%3E") 12 12, crosshair; }
+.windie-ink-shape-menu { position: fixed; z-index: 100000; display: grid; gap: 4px; width: 190px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; padding: 6px; border: 1px solid; border-radius: 10px; box-shadow: 0 8px 28px rgb(0 0 0 / 22%) !important; }
+.windie-ink-shape-menu[hidden] { display: none !important; }
+.windie-ink-shape-menu button { display: block; width: 100%; min-height: 34px; padding: 7px 10px; border-radius: 6px; text-align: left; cursor: pointer; }
+.windie-ink-modal { width: min(1200px, 95vw); max-width: 95vw; }
+.windie-ink-modal .modal-content { max-height: 85vh; overflow: auto; }
+.windie-ink-modal .windie-ink { margin: 0; }
+@media (max-width: 600px) { .windie-ink .windie-ink-tools { gap: 5px; padding: 8px; } .windie-ink .windie-ink-tools button { padding: 0 8px; } }
+
+/* Pointer selection and arbitrary custom appearance. */
+.windie-ink[data-tool="pointer"] canvas {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.windie-ink-paper-menu .windie-ink-colors-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 10px;
+  padding: 12px;
+  color: var(--ink-ui-text) !important;
+  background: var(--ink-ui-toolbar) !important;
+  border-bottom: 1px solid var(--ink-ui-border) !important;
+}
+.windie-ink-paper-menu .windie-ink-colors-panel[hidden] { display: none !important; }
+.windie-ink-paper-menu .windie-ink-colors-panel label {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  color: var(--ink-ui-text) !important; font-size: 12px;
+}
+.windie-ink-paper-menu .windie-ink-colors-panel input[type="color"] {
+  appearance: auto !important; color-scheme: var(--ink-ui-scheme) !important;
+  width: 40px; height: 30px; padding: 2px; cursor: pointer;
+  border: 1px solid var(--ink-ui-border) !important; border-radius: 5px;
+  background: var(--ink-ui-button) !important; box-shadow: none !important; filter: none !important;
+}
+.windie-ink-paper-menu .windie-ink-colors-panel p {
+  grid-column: 1 / -1; margin: 0; color: var(--ink-ui-muted) !important; font-size: 11px;
+}
+
+/* Inline text is positioned in paper coordinates, not in a fixed form. */
+.windie-ink .windie-ink-surface { position: relative; isolation: isolate; }
+.windie-ink .windie-ink-surface canvas { position: relative; z-index: 0; }
+.windie-ink.is-editing[data-tool="text"] canvas { cursor: text; }
+.windie-ink .windie-ink-inline-text {
+  position: absolute; z-index: 4; transform-origin: top left;
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+.windie-ink .windie-ink-inline-text[hidden] { display: none !important; }
+.windie-ink .windie-ink-text-body { position: relative; width: 100%; }
+.windie-ink .windie-ink-inline-text textarea {
+  display: block; box-sizing: border-box; width: 100%; min-height: 0;
+  margin: 0 !important; padding: 0 2px 0 0 !important; border: 0 !important; border-radius: 0 !important;
+  outline: 1px dashed var(--ink-ui-accent) !important; outline-offset: 2px;
+  color-scheme: var(--ink-ui-scheme) !important;
+  color: var(--ink-edit-text, var(--ink-default)) !important; caret-color: currentColor;
+  background: transparent !important; background-image: none !important;
+  box-shadow: none !important; text-shadow: none !important; filter: none !important;
+  font-family: sans-serif !important; font-weight: normal !important; font-style: normal !important;
+  letter-spacing: normal !important; text-transform: none !important; text-align: start;
+  white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 4;
+  resize: none; overflow: hidden; user-select: text; -webkit-user-select: text;
+}
+.windie-ink .windie-ink-inline-text textarea::placeholder { color: var(--ink-ui-muted) !important; opacity: .75; }
+.windie-ink .windie-ink-text-controls {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  box-sizing: border-box; margin-top: 8px; padding: 7px;
+  color: var(--ink-ui-text) !important; background: var(--ink-ui-toolbar) !important;
+  border: 1px solid var(--ink-ui-border); border-radius: 7px;
+  box-shadow: 0 3px 12px rgb(0 0 0 / 15%);
+}
+.windie-ink .windie-ink-text-controls label { display: inline-flex; align-items: center; gap: 4px; margin: 0; font-size: 11px; color: var(--ink-ui-text) !important; }
+.windie-ink .windie-ink-text-controls input,
+.windie-ink .windie-ink-text-controls button,
+.windie-ink .windie-ink-text-resize,
+.windie-ink-paper-menu button,
+.windie-ink-paper-menu select {
+  box-sizing: border-box; color-scheme: var(--ink-ui-scheme) !important;
+  color: var(--ink-ui-text) !important; background: var(--ink-ui-button) !important;
+  background-image: none !important; border: 1px solid var(--ink-ui-border) !important;
+  border-radius: 5px; box-shadow: none !important; filter: none !important;
+  font-family: sans-serif; font-size: 12px; height: 28px; margin: 0;
+}
+.windie-ink .windie-ink-text-controls input[type="number"] { width: 54px; padding: 2px 4px; }
+.windie-ink .windie-ink-text-controls input[type="color"] { width: 28px; padding: 2px; cursor: pointer; }
+.windie-ink .windie-ink-text-controls button { padding: 0 7px; cursor: pointer; }
+.windie-ink .windie-ink-text-controls .windie-ink-text-move { cursor: grab; touch-action: none; }
+.windie-ink .windie-ink-text-controls .windie-ink-text-move:active { cursor: grabbing; }
+.windie-ink .windie-ink-text-resize { position: absolute; right: -7px; bottom: -7px; width: 18px; height: 18px; padding: 0; font-size: 14px; cursor: ew-resize; touch-action: none; z-index: 1; }
+.windie-ink .windie-ink-text-controls button:not(:disabled):hover,
+.windie-ink-paper-menu button:hover { background: var(--ink-ui-hover) !important; }
+.windie-ink .windie-ink-text-controls button:disabled { opacity: .4; cursor: default; }
+.windie-ink .windie-ink-text-error { width: 100%; color: var(--ink-ui-text) !important; font-size: 11px; }
+.windie-ink .windie-ink-text-error:empty { display: none; }
+.windie-ink .windie-ink-text-controls :focus-visible,
+.windie-ink-paper-menu :focus-visible { outline: 2px solid var(--ink-ui-accent) !important; outline-offset: 2px; }
+/* Presets, custom colors and grid choices share a single Paper menu. */
+.windie-ink-paper-menu { position: fixed; z-index: 100001; box-sizing: border-box; display: grid; gap: 12px; padding: 12px; border: 1px solid; border-radius: 10px; box-shadow: 0 8px 28px rgb(0 0 0 / 22%); max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; }
+.windie-ink-paper-menu[hidden] { display: none !important; }
+.windie-ink-paper-presets { display: flex; flex-wrap: wrap; gap: 5px; }
+.windie-ink-paper-menu button { padding: 0 8px; cursor: pointer; }
+.windie-ink-paper-menu button[aria-pressed="true"] { color: var(--ink-ui-accent-text) !important; background: var(--ink-ui-accent) !important; border-color: var(--ink-ui-accent) !important; }
+.windie-ink-paper-menu > label { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--ink-ui-text) !important; font-size: 12px; }
+.windie-ink-paper-menu select { appearance: auto !important; width: 160px; padding: 0 5px; }
+.windie-ink-paper-menu select option { background: var(--ink-ui-panel) !important; color: var(--ink-ui-text) !important; }
+.windie-ink-paper-menu .windie-ink-colors-panel { padding: 8px 0; border: 0; background: transparent !important; grid-template-columns: 1fr 1fr; }
+.windie-ink-paper-menu p { margin: 0; line-height: 1.5; color: var(--ink-ui-muted) !important; font-size: 11px; }
+/* Keep label, range track and current width on the toolbar's center line. */
+.windie-ink .windie-ink-tools .windie-ink-width-control { display: inline-flex; align-items: center; flex-wrap: nowrap; gap: 7px; height: 30px; margin: 0 4px; padding: 0; line-height: 1; }
+.windie-ink .windie-ink-width-control input[type="range"] { display: block; flex: 0 0 84px; width: 84px; height: 20px; margin: 0 !important; padding: 0 !important; border: 0 !important; vertical-align: middle; }
+.windie-ink .windie-ink-width-control output { display: inline-flex; align-items: center; justify-content: center; min-width: 18px; height: 30px; margin: 0; padding: 0; font-size: 12px; font-variant-numeric: tabular-nums; color: var(--ink-ui-text) !important; }
+
+/* Zoom is a viewport transform; the canvas's stored geometry is unchanged. */
+.windie-ink .windie-ink-viewport {
+  position: relative; overflow: auto; max-height: 72vh; min-height: 160px;
+  overscroll-behavior: contain; scrollbar-gutter: stable;
+  background: var(--ink-ui-toolbar) !important;
+}
+.windie-ink .windie-ink-viewport .windie-ink-surface {
+  max-width: none !important; min-width: 0; margin: 0; flex-shrink: 0;
+}
+.windie-ink .windie-ink-viewport canvas { max-width: none !important; }
+.windie-ink .windie-ink-zoom-controls {
+  display: inline-flex; flex-wrap: nowrap; align-items: center; gap: 3px; height: 30px;
+}
+.windie-ink .windie-ink-zoom-controls select { width: 78px; max-width: 78px; }
+.windie-ink .windie-ink-zoom-controls button { min-width: 28px; padding: 0 7px; }
+.windie-ink-import-menu { position: fixed; z-index: 100002; width: 230px; max-width: calc(100vw - 16px); padding: 6px; display: grid; gap: 4px; border: 1px solid; border-radius: 9px; box-shadow: 0 8px 28px rgb(0 0 0 / 22%); }
+.windie-ink-import-menu[hidden] { display: none !important; }
+.windie-ink-import-menu button { display: block; width: 100%; min-height: 34px; padding: 7px 10px; text-align: left; cursor: pointer; border-radius: 5px; }
+.windie-ink-import-menu button,
+.windie-ink-import-dialog input:not([type="checkbox"]),
+.windie-ink-import-dialog select,
+.windie-ink-import-dialog textarea,
+.windie-ink-import-dialog button {
+  box-sizing: border-box; color-scheme: var(--ink-ui-scheme) !important;
+  color: var(--ink-ui-text) !important; background: var(--ink-ui-button) !important;
+  background-image: none !important; border: 1px solid var(--ink-ui-border) !important;
+  box-shadow: none !important; filter: none !important; border-radius: 5px; font-family: inherit;
+}
+.windie-ink-import-menu button:hover,
+.windie-ink-import-dialog button:not(:disabled):hover { background: var(--ink-ui-hover) !important; }
+.windie-ink-import-menu :focus-visible,
+.windie-ink-import-dialog :focus-visible { outline: 2px solid var(--ink-ui-accent) !important; outline-offset: 2px; }
+.windie-ink-import-modal { width: min(620px,94vw); }
+.windie-ink-import-dialog { display: grid; gap: 12px; padding: 12px; }
+.windie-ink-import-dialog h2 { margin: 0 0 4px; color: var(--ink-ui-text) !important; }
+.windie-ink-import-dialog > input,
+.windie-ink-import-dialog > select,
+.windie-ink-import-dialog textarea { width: 100%; padding: 8px; }
+.windie-ink-import-dialog select[size] { min-height: 150px; }
+.windie-ink-import-dialog select option { color: var(--ink-ui-text) !important; background: var(--ink-ui-panel) !important; padding: 4px 6px; }
+.windie-ink-import-dialog > label { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--ink-ui-text) !important; }
+.windie-ink-import-dialog > label select { padding: 5px; min-width: 180px; }
+.windie-ink-import-dialog p { margin: 0; font-size: 12px; line-height: 1.5; color: var(--ink-ui-muted) !important; overflow-wrap: anywhere; }
+.windie-ink-import-dialog textarea { resize: vertical; min-height: 120px; max-height: 30vh; white-space: pre-wrap; font-size: 13px; line-height: 1.5; }
+.windie-ink-import-details { display: grid; gap: 8px; max-height: 36vh; overflow: auto; }
+.windie-ink-import-details > label { display: flex; align-items: center; gap: 8px; overflow-wrap: anywhere; color: var(--ink-ui-text) !important; }
+.windie-ink-import-details input[type="checkbox"] { appearance: auto !important; accent-color: var(--ink-ui-accent); color-scheme: var(--ink-ui-scheme) !important; }
+.windie-ink-import-actions { display: flex; gap: 8px; justify-content: flex-end; }
+.windie-ink-import-actions button { padding: 6px 14px; cursor: pointer; }
+.windie-ink-import-actions button:disabled { opacity: .4; cursor: default; }
