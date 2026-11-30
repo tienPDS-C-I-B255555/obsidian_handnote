@@ -1,4 +1,4 @@
-Handnote for Obsidian
+Handnote canvas for Obsidian
 Your handnote in your note
 
 Work through equations by hand, draw a diagram, or combine text and images beside your Markdown. Move around the canvas without extending the note's visible drawing area.
