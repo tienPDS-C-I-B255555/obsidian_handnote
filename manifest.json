@@ -1,6 +1,6 @@
 {
-  "id": "handnote",
-  "name": "Handnote",
+  "id": "handnote canvans",
+  "name": "Handnote canvas",
   "version": "0.9.4",
   "minAppVersion": "1.15.1",
   "description": "Handwrite, sketch diagrams, and add formatted text and images to an infinite canvas inside your notes.",
