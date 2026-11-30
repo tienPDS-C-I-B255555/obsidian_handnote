@@ -1,14 +1,11 @@
 Handnote for Obsidian
-An infinite canvas for handwriting, sketches, and visual notes inside Obsidian.
+Your handnote in your note
 
 Work through equations by hand, draw a diagram, or combine text and images beside your Markdown. Move around the canvas without extending the note's visible drawing area.
 Demo
-<!--
-Add your own screenshots or GIFs here.
-Suggested file: assets/demo.png
-Remove the comment markers around the image line below after adding the file.
--->
-<!-- ![Handnote canvas with handwriting, shapes, and formatted text](assets/demo.png) -->Features
+<img width="831" height="569" alt="image" src="https://github.com/user-attachments/assets/2dc90b38-a6f3-43ea-84f6-8150a5068739" />
+
+
 - Infinite canvas: write in all directions, pan independently of selection, and zoom around your cursor.
 - Drawing tools: pen, highlighter, stroke eraser, ink colors, and adjustable stroke width.
 - Shapes: lines, arrows, rectangles, ellipses, circles, triangles, and diamonds.
@@ -31,6 +28,9 @@ Quick start
 3. Switch to Live Preview or Reading view to interact with the canvas.
 4. Choose a drawing tool, a shape, or Text and start working.
 Drawing changes save back to the note automatically. Use Save to request a save, Expand for a larger editor, and Fit to bring the drawing into view.
+
+#Quick start: 
+<img width="782" height="494" alt="image" src="https://github.com/user-attachments/assets/399d49b1-86c1-4cf7-b393-d3a41b4f59e7" />
 
 To create a separate handwriting note, run New handwriting page from the Command palette.
 Canvas controls
