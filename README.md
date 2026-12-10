@@ -10,7 +10,11 @@ Quick demo:
 
 https://github.com/user-attachments/assets/26066c19-e441-490c-88d7-af573a3581cd
 
-
+Get started
+1. Open a note and place your cursor where you want to draw.
+2. Open the Command palette and run Insert handwriting board. You can also right-click in the editor and choose the same command.
+3. Use Live Preview or Reading view to see the canvas.
+4. Pick a tool and start drawing.
 
 What you can do
 - Write anywhere: use an infinite canvas with pan and zoom.
@@ -20,11 +24,7 @@ What you can do
 - Edit groups: select several objects, move or delete them together, and undo changes.
 - Change the paper: choose blank, lined, square, or dotted backgrounds with light, dark, or custom colors.
 - Import and share: add images or content from other notes, then export PNG, JPEG, SVG, or editable JSON.
-Get started
-1. Open a note and place your cursor where you want to draw.
-2. Open the Command palette and run Insert handwriting board. You can also right-click in the editor and choose the same command.
-3. Use Live Preview or Reading view to see the canvas.
-4. Pick a tool and start drawing.
+
 
 <img width="782" height="494" alt="image" src="https://github.com/user-attachments/assets/399d49b1-86c1-4cf7-b393-d3a41b4f59e7" />
 
