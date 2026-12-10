@@ -31,7 +31,12 @@ Get started
 Your drawing saves automatically. Use Expand for a larger editor and Fit to bring your drawing into view.
 Want a separate handwriting note?
 Run New handwriting page from the Command palette.
+
+
 <img width="587" height="250" alt="image" src="https://github.com/user-attachments/assets/cdb15adb-bd11-4749-ab94-d52cd9357785" />
+
+
+
 Essential controls
 
 
