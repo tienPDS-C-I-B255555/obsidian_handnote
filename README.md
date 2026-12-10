@@ -7,7 +7,10 @@ Demo
 
 Quick demo:
 
-https://github.com/user-attachments/assets/90caafc4-614a-4451-843d-f58fb666495c
+
+https://github.com/user-attachments/assets/26066c19-e441-490c-88d7-af573a3581cd
+
+
 
 What you can do
 - Write anywhere: use an infinite canvas with pan and zoom.
@@ -30,6 +33,8 @@ Want a separate handwriting note?
 Run New handwriting page from the Command palette.
 <img width="587" height="250" alt="image" src="https://github.com/user-attachments/assets/cdb15adb-bd11-4749-ab94-d52cd9357785" />
 Essential controls
+
+
 | To… | Do this |
 | --- | --- |
 | Select several objects | Choose **Pointer**, then left-drag a selection box from empty paper. |
