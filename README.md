@@ -1,5 +1,5 @@
-Handnote canvas for Obsidian
-Your handnote in your note
+
+**Your handnote in your note**
 
 Work through equations by hand, draw a diagram, or combine text and images beside your Markdown. Move around the canvas without extending the note's visible drawing area.
 Demo
@@ -7,8 +7,8 @@ Demo
 
 Quick demo:
 
+<img width="400" height="225" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c" src="https://github.com/user-attachments/assets/fa9546ad-04a7-4247-9ef5-85393b0abc1a" />
 
-https://github.com/user-attachments/assets/26066c19-e441-490c-88d7-af573a3581cd
 
 Get started
 1. Open a note and place your cursor where you want to draw.
