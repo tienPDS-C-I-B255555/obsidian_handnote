@@ -8,7 +8,7 @@ Demo
 Quick demo:
 
 
-<img width="1000" height="1000" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c" src="https://github.com/user-attachments/assets/fa9546ad-04a7-4247-9ef5-85393b0abc1a" />
+<img width="800" height="800" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c" src="https://github.com/user-attachments/assets/fa9546ad-04a7-4247-9ef5-85393b0abc1a" />
 
 
 Get started
