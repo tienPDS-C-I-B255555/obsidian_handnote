@@ -7,7 +7,8 @@ Demo
 
 Quick demo:
 
-<img width="400" height="225" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c" src="https://github.com/user-attachments/assets/fa9546ad-04a7-4247-9ef5-85393b0abc1a" />
+
+<img width="600" height="225" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c" src="https://github.com/user-attachments/assets/fa9546ad-04a7-4247-9ef5-85393b0abc1a" />
 
 
 Get started
