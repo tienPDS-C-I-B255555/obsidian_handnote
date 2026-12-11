@@ -8,7 +8,8 @@ Demo
 Quick demo:
 
 
-![Uploading 723493595-90caafc4-614a-4451-843d-f58fb666495c (1).gif…]()
+<img width="1920" height="1080" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c (1)" src="https://github.com/user-attachments/assets/e366e911-7a8b-4e87-b27b-38bd46b68d8b" />
+
 
 
 
