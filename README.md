@@ -2,14 +2,13 @@
 **Your handnote in your note**
 
 Work through equations by hand, draw a diagram, or combine text and images beside your Markdown. Move around the canvas without extending the note's visible drawing area.
-Demo
+
 <img width="831" height="569" alt="image" src="https://github.com/user-attachments/assets/2dc90b38-a6f3-43ea-84f6-8150a5068739" />
 
 Quick demo:
 
 
 <img width="900" height="580" alt="723493595-90caafc4-614a-4451-843d-f58fb666495c (1)" src="https://github.com/user-attachments/assets/e366e911-7a8b-4e87-b27b-38bd46b68d8b" />
-
 
 
 
@@ -90,6 +89,7 @@ Privacy and local settings
 No account, API key, or external service is required.
 
 Preferences, camera position, in-progress text, and recovery drafts are stored locally on the current device and do not travel with the Markdown note. Undo/redo history may reset after a reload or external note change. Keep regular vault backups for long-term recovery.
+
 Current limits
 - Desktop mouse and keyboard input only; touch-only drawing is not supported.
 - Use Live Preview or Reading view for graphical editing. Source mode shows the stored drawing data.
@@ -97,13 +97,8 @@ Current limits
 - Formatting applies to a whole text box, rather than individual words.
 - Font availability depends on your device; unavailable fonts use fallbacks. SVG text may look different on another device.
 - Large drawings and embedded images can affect performance. Raster exports may reduce resolution to stay within size limits.
-</details><details>
-<summary>Manual installation</summary>
-1. Download main.js, manifest.json, and styles.css from the same release.
-2. Place them in your vault's .obsidian/plugins/handnote/ folder.
-3. Restart Obsidian and enable Handnote in Settings → Community plugins.
-To update, replace the plugin files and disable/re-enable Handnote.
-</details>Feedback
+
+
 Found a bug? Open an issue with your Obsidian version, operating system, steps to reproduce, and expected versus actual behavior. Add a screenshot or small example when useful.
 License
 See LICENSE for the license terms.
